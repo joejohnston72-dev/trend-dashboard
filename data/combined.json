@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T21:21:35+00:00",
+  "generated_at": "2026-12-01T14:12:49+00:00",
   "headline": {
     "n": 0
   },
@@ -10,17 +10,17 @@
       "slug": "value",
       "kind": "portfolio",
       "status": "active",
-      "generated_at": "2026-11-25T21:21:35+00:00",
+      "generated_at": "2026-12-01T14:12:49+00:00",
       "headline": {
-        "return_pct": -6.47,
-        "bench_return_pct": -6.19,
-        "vs_bench_pts": -0.27,
-        "nav_gbp": 9353.41,
+        "return_pct": -1.79,
+        "bench_return_pct": -0.52,
+        "vs_bench_pts": -1.27,
+        "nav_gbp": 9821.14,
         "cash_gbp": 0.0,
         "start_capital": 10000.0,
         "start_date": "2026-11-13",
-        "core_pct": 75.3,
-        "picks_pct": 24.7,
+        "core_pct": 75.5,
+        "picks_pct": 24.5,
         "n_picks": 8
       },
       "counts": {
@@ -32,12 +32,12 @@
   ],
   "issues": [],
   "schedule": {
-    "next_checkin": "2026-11-29T17:00+00:00",
+    "next_checkin": "2026-12-02T17:00+00:00",
     "checkin_days": [
       "wed",
       "sun"
     ],
-    "next_screen": "first check-in on/after 2026-12-01"
+    "next_screen": "first check-in on/after 2027-01-01"
   },
   "open": []
 }

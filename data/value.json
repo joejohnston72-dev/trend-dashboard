@@ -3,7 +3,7 @@
   "slug": "value",
   "kind": "portfolio",
   "status": "active",
-  "generated_at": "2026-11-25T21:21:35+00:00",
+  "generated_at": "2026-12-01T14:12:49+00:00",
   "strategy": {
     "name": "value",
     "core_weight": 0.75,
@@ -11,15 +11,15 @@
     "benchmark": "Vanguard FTSE All-World (Acc)"
   },
   "headline": {
-    "return_pct": -6.47,
-    "bench_return_pct": -6.19,
-    "vs_bench_pts": -0.27,
-    "nav_gbp": 9353.41,
+    "return_pct": -1.79,
+    "bench_return_pct": -0.52,
+    "vs_bench_pts": -1.27,
+    "nav_gbp": 9821.14,
     "cash_gbp": 0.0,
     "start_capital": 10000.0,
     "start_date": "2026-11-13",
-    "core_pct": 75.3,
-    "picks_pct": 24.7,
+    "core_pct": 75.5,
+    "picks_pct": 24.5,
     "n_picks": 8
   },
   "counts": {
@@ -45,6 +45,11 @@
       "date": "2026-11-25",
       "port_pct": -6.47,
       "bench_pct": -6.19
+    },
+    {
+      "date": "2026-12-01",
+      "port_pct": -1.79,
+      "bench_pct": -0.52
     }
   ],
   "holdings": [
@@ -52,9 +57,9 @@
       "ticker": "IWFV.L",
       "name": "iShares Edge MSCI World Value Factor (Acc)",
       "sleeve": "core",
-      "weight_pct": 44.68,
-      "value_gbp": 4179.08,
-      "return_pct": -7.13,
+      "weight_pct": 45.26,
+      "value_gbp": 4444.57,
+      "return_pct": -1.23,
       "entry_date": "2026-11-13",
       "why": "",
       "rank_at_buy": null
@@ -63,9 +68,9 @@
       "ticker": "AVSG.L",
       "name": "Avantis Global Small Cap Value (Acc)",
       "sleeve": "core",
-      "weight_pct": 30.63,
-      "value_gbp": 2864.99,
-      "return_pct": -4.5,
+      "weight_pct": 30.25,
+      "value_gbp": 2970.53,
+      "return_pct": -0.98,
       "entry_date": "2026-11-13",
       "why": "",
       "rank_at_buy": null
@@ -74,9 +79,9 @@
       "ticker": "OMC",
       "name": "Omnicom Group",
       "sleeve": "pick",
-      "weight_pct": 3.46,
-      "value_gbp": 324.09,
-      "return_pct": 3.71,
+      "weight_pct": 3.31,
+      "value_gbp": 325.48,
+      "return_pct": 4.15,
       "entry_date": "2026-11-13",
       "why": "~9x operating profit \u00b7 cash yield 19% \u00b7 ROE 10% \u00b7 sales +59% \u00b7 debt 1.8x profits",
       "rank_at_buy": 29
@@ -85,20 +90,31 @@
       "ticker": "CPAY",
       "name": "Corpay",
       "sleeve": "pick",
-      "weight_pct": 3.3,
-      "value_gbp": 309.0,
-      "return_pct": -1.12,
+      "weight_pct": 3.16,
+      "value_gbp": 310.18,
+      "return_pct": -0.74,
       "entry_date": "2026-11-13",
       "why": "~15x operating profit \u00b7 cash yield 7% \u00b7 ROE 32% \u00b7 sales +18% \u00b7 debt 2.8x profits",
       "rank_at_buy": 13
     },
     {
+      "ticker": "SAGA.L",
+      "name": "Saga",
+      "sleeve": "pick",
+      "weight_pct": 3.08,
+      "value_gbp": 302.69,
+      "return_pct": -3.14,
+      "entry_date": "2026-11-13",
+      "why": "~9x operating profit \u00b7 cash yield 25% \u00b7 ROE 30% \u00b7 sales +12% \u00b7 net cash",
+      "rank_at_buy": 19
+    },
+    {
       "ticker": "AAF.L",
       "name": "Airtel Africa",
       "sleeve": "pick",
-      "weight_pct": 3.15,
-      "value_gbp": 294.5,
-      "return_pct": -5.76,
+      "weight_pct": 3.07,
+      "value_gbp": 301.57,
+      "return_pct": -3.5,
       "entry_date": "2026-11-13",
       "why": "~8x operating profit \u00b7 cash yield 9% \u00b7 ROE 27% \u00b7 sales +25% \u00b7 debt 1.8x profits",
       "rank_at_buy": 21
@@ -107,9 +123,9 @@
       "ticker": "HAS",
       "name": "Hasbro",
       "sleeve": "pick",
-      "weight_pct": 3.1,
-      "value_gbp": 290.09,
-      "return_pct": -7.17,
+      "weight_pct": 3.01,
+      "value_gbp": 295.88,
+      "return_pct": -5.32,
       "entry_date": "2026-11-13",
       "why": "~14x operating profit \u00b7 cash yield 5% \u00b7 ROE 140% \u00b7 sales +15% \u00b7 debt 1.6x profits",
       "rank_at_buy": 15
@@ -118,49 +134,134 @@
       "ticker": "NTAP",
       "name": "NetApp",
       "sleeve": "pick",
-      "weight_pct": 3.06,
-      "value_gbp": 286.0,
-      "return_pct": -8.48,
+      "weight_pct": 3.01,
+      "value_gbp": 295.19,
+      "return_pct": -5.54,
       "entry_date": "2026-11-13",
       "why": "~18x operating profit \u00b7 cash yield 3% \u00b7 ROE 115% \u00b7 sales +30% \u00b7 net cash",
       "rank_at_buy": 26
     },
     {
-      "ticker": "SAGA.L",
-      "name": "Saga",
+      "ticker": "HOC.L",
+      "name": "Hochschild Mining",
       "sleeve": "pick",
-      "weight_pct": 3.06,
-      "value_gbp": 286.42,
-      "return_pct": -8.35,
+      "weight_pct": 2.95,
+      "value_gbp": 290.09,
+      "return_pct": -7.17,
       "entry_date": "2026-11-13",
-      "why": "~9x operating profit \u00b7 cash yield 25% \u00b7 ROE 30% \u00b7 sales +12% \u00b7 net cash",
-      "rank_at_buy": 19
+      "why": "~5x operating profit \u00b7 cash yield 11% \u00b7 ROE 42% \u00b7 sales +62% \u00b7 net cash",
+      "rank_at_buy": 3
     },
     {
       "ticker": "PAF.L",
       "name": "Pan African Resources",
       "sleeve": "pick",
-      "weight_pct": 2.82,
-      "value_gbp": 263.43,
-      "return_pct": -15.7,
+      "weight_pct": 2.9,
+      "value_gbp": 284.96,
+      "return_pct": -8.81,
       "entry_date": "2026-11-13",
       "why": "~5x operating profit \u00b7 cash yield 11% \u00b7 ROE 45% \u00b7 sales +91% \u00b7 net cash",
       "rank_at_buy": 4
-    },
-    {
-      "ticker": "HOC.L",
-      "name": "Hochschild Mining",
-      "sleeve": "pick",
-      "weight_pct": 2.73,
-      "value_gbp": 255.81,
-      "return_pct": -18.14,
-      "entry_date": "2026-11-13",
-      "why": "~5x operating profit \u00b7 cash yield 11% \u00b7 ROE 42% \u00b7 sales +62% \u00b7 net cash",
-      "rank_at_buy": 3
     }
   ],
   "alerts": [],
-  "screen": {},
+  "screen": {
+    "date": "2026-12-01",
+    "coverage": 1.0,
+    "qualifying": 368,
+    "top": [
+      {
+        "rank": 1,
+        "ticker": "SNDK",
+        "name": "Sandisk",
+        "sector": "Technology",
+        "region": "US",
+        "mark": "capped",
+        "why": "profit yield 22% (~5x EV/operating profit), cash yield 11%, ROE 141%, margin 73%, sales +378% y/y, net cash, 1y price +250%"
+      },
+      {
+        "rank": 2,
+        "ticker": "APA",
+        "name": "APA Corporation",
+        "sector": "Energy",
+        "region": "US",
+        "mark": "capped",
+        "why": "profit yield 21% (~5x EV/operating profit), cash yield 13%, ROE 33%, margin 43%, sales +32% y/y, debt 0.5x profits, 1y price +84%"
+      },
+      {
+        "rank": 3,
+        "ticker": "MU",
+        "name": "Micron Technology",
+        "sector": "Technology",
+        "region": "US",
+        "mark": "capped",
+        "why": "profit yield 13% (~8x EV/operating profit), cash yield 4%, ROE 88%, margin 75%, sales +379% y/y, net cash, 1y price +188%"
+      },
+      {
+        "rank": 4,
+        "ticker": "HOC.L",
+        "name": "Hochschild Mining",
+        "sector": "Basic Materials",
+        "region": "UK",
+        "mark": "held",
+        "why": "profit yield 24% (~4x EV/operating profit), cash yield 12%, ROE 42%, margin 44%, sales +62% y/y, net cash, 1y price -1%"
+      },
+      {
+        "rank": 5,
+        "ticker": "MPC",
+        "name": "Marathon Petroleum",
+        "sector": "Energy",
+        "region": "US",
+        "mark": "capped",
+        "why": "profit yield 17% (~6x EV/operating profit), cash yield 16%, ROE 60%, margin 12%, sales +61% y/y, debt 0.9x profits, 1y price +93%"
+      },
+      {
+        "rank": 6,
+        "ticker": "PAF.L",
+        "name": "Pan African Resources",
+        "sector": "Basic Materials",
+        "region": "UK",
+        "mark": "held",
+        "why": "profit yield 21% (~5x EV/operating profit), cash yield 12%, ROE 45%, margin 47%, sales +91% y/y, net cash, 1y price -5%"
+      },
+      {
+        "rank": 7,
+        "ticker": "CF",
+        "name": "CF Industries",
+        "sector": "Basic Materials",
+        "region": "US",
+        "mark": "capped",
+        "why": "profit yield 17% (~6x EV/operating profit), cash yield 9%, ROE 31%, margin 38%, sales +12% y/y, debt 0.2x profits, 1y price +50%"
+      },
+      {
+        "rank": 8,
+        "ticker": "EOG",
+        "name": "EOG Resources",
+        "sector": "Energy",
+        "region": "US",
+        "mark": "capped",
+        "why": "profit yield 13% (~8x EV/operating profit), cash yield 7%, ROE 26%, margin 35%, sales +43% y/y, debt 0.2x profits, 1y price +39%"
+      },
+      {
+        "rank": 9,
+        "ticker": "VLO",
+        "name": "Valero Energy",
+        "sector": "Energy",
+        "region": "US",
+        "mark": "capped",
+        "why": "profit yield 19% (~5x EV/operating profit), cash yield 13%, ROE 47%, margin 12%, sales +46% y/y, debt 0.1x profits, 1y price +90%"
+      },
+      {
+        "rank": 10,
+        "ticker": "FRES.L",
+        "name": "Fresnillo plc",
+        "sector": "Basic Materials",
+        "region": "UK",
+        "mark": "capped",
+        "why": "profit yield 17% (~6x EV/operating profit), cash yield 9%, ROE 53%, margin 59%, sales +75% y/y, net cash, 1y price -16%"
+      }
+    ]
+  },
   "trades": [
     {
       "date": "2026-11-13",
@@ -205,11 +306,11 @@
   ],
   "issues": [],
   "schedule": {
-    "next_checkin": "2026-11-29T17:00+00:00",
+    "next_checkin": "2026-12-02T17:00+00:00",
     "checkin_days": [
       "wed",
       "sun"
     ],
-    "next_screen": "first check-in on/after 2026-12-01"
+    "next_screen": "first check-in on/after 2027-01-01"
   }
 }
