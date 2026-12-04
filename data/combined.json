@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:12:49+00:00",
+  "generated_at": "2026-12-04T17:34:33+00:00",
   "headline": {
     "n": 0
   },
@@ -10,17 +10,17 @@
       "slug": "value",
       "kind": "portfolio",
       "status": "active",
-      "generated_at": "2026-12-01T14:12:49+00:00",
+      "generated_at": "2026-12-04T17:34:33+00:00",
       "headline": {
-        "return_pct": -1.79,
-        "bench_return_pct": -0.52,
-        "vs_bench_pts": -1.27,
-        "nav_gbp": 9821.14,
+        "return_pct": -0.4,
+        "bench_return_pct": -0.66,
+        "vs_bench_pts": 0.26,
+        "nav_gbp": 9959.72,
         "cash_gbp": 0.0,
         "start_capital": 10000.0,
         "start_date": "2026-11-13",
-        "core_pct": 75.5,
-        "picks_pct": 24.5,
+        "core_pct": 75.0,
+        "picks_pct": 25.0,
         "n_picks": 8
       },
       "counts": {
@@ -32,7 +32,7 @@
   ],
   "issues": [],
   "schedule": {
-    "next_checkin": "2026-12-02T17:00+00:00",
+    "next_checkin": "2026-12-06T17:00+00:00",
     "checkin_days": [
       "wed",
       "sun"
