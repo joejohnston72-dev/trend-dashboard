@@ -3,7 +3,7 @@
   "slug": "value",
   "kind": "portfolio",
   "status": "active",
-  "generated_at": "2026-12-18T20:37:31+00:00",
+  "generated_at": "2026-12-21T14:57:39+00:00",
   "strategy": {
     "name": "value",
     "core_weight": 0.75,
@@ -11,15 +11,15 @@
     "benchmark": "Vanguard FTSE All-World (Acc)"
   },
   "headline": {
-    "return_pct": -1.1,
-    "bench_return_pct": -0.23,
-    "vs_bench_pts": -0.88,
-    "nav_gbp": 9889.64,
+    "return_pct": -1.16,
+    "bench_return_pct": 0.21,
+    "vs_bench_pts": -1.37,
+    "nav_gbp": 9884.34,
     "cash_gbp": 0.0,
     "start_capital": 10000.0,
     "start_date": "2026-11-13",
-    "core_pct": 74.7,
-    "picks_pct": 25.3,
+    "core_pct": 75.0,
+    "picks_pct": 25.0,
     "n_picks": 8
   },
   "counts": {
@@ -75,6 +75,11 @@
       "date": "2026-12-18",
       "port_pct": -1.1,
       "bench_pct": -0.23
+    },
+    {
+      "date": "2026-12-21",
+      "port_pct": -1.16,
+      "bench_pct": 0.21
     }
   ],
   "holdings": [
@@ -82,9 +87,9 @@
       "ticker": "IWFV.L",
       "name": "iShares Edge MSCI World Value Factor (Acc)",
       "sleeve": "core",
-      "weight_pct": 45.48,
-      "value_gbp": 4497.82,
-      "return_pct": -0.05,
+      "weight_pct": 45.65,
+      "value_gbp": 4512.48,
+      "return_pct": 0.28,
       "entry_date": "2026-11-13",
       "why": "",
       "rank_at_buy": null
@@ -93,9 +98,9 @@
       "ticker": "AVSG.L",
       "name": "Avantis Global Small Cap Value (Acc)",
       "sleeve": "core",
-      "weight_pct": 29.26,
-      "value_gbp": 2893.55,
-      "return_pct": -3.55,
+      "weight_pct": 29.31,
+      "value_gbp": 2896.69,
+      "return_pct": -3.44,
       "entry_date": "2026-11-13",
       "why": "",
       "rank_at_buy": null
@@ -104,42 +109,42 @@
       "ticker": "NTAP",
       "name": "NetApp",
       "sleeve": "pick",
-      "weight_pct": 3.55,
-      "value_gbp": 351.04,
-      "return_pct": 12.33,
+      "weight_pct": 3.56,
+      "value_gbp": 351.4,
+      "return_pct": 12.45,
       "entry_date": "2026-11-13",
       "why": "~18x operating profit \u00b7 cash yield 3% \u00b7 ROE 115% \u00b7 sales +30% \u00b7 net cash",
       "rank_at_buy": 26
     },
     {
-      "ticker": "CPAY",
-      "name": "Corpay",
-      "sleeve": "pick",
-      "weight_pct": 3.34,
-      "value_gbp": 329.99,
-      "return_pct": 5.6,
-      "entry_date": "2026-11-13",
-      "why": "~15x operating profit \u00b7 cash yield 7% \u00b7 ROE 32% \u00b7 sales +18% \u00b7 debt 2.8x profits",
-      "rank_at_buy": 13
-    },
-    {
       "ticker": "SAGA.L",
       "name": "Saga",
       "sleeve": "pick",
-      "weight_pct": 3.29,
-      "value_gbp": 325.16,
-      "return_pct": 4.05,
+      "weight_pct": 3.28,
+      "value_gbp": 324.03,
+      "return_pct": 3.69,
       "entry_date": "2026-11-13",
       "why": "~9x operating profit \u00b7 cash yield 25% \u00b7 ROE 30% \u00b7 sales +12% \u00b7 net cash",
       "rank_at_buy": 19
     },
     {
+      "ticker": "CPAY",
+      "name": "Corpay",
+      "sleeve": "pick",
+      "weight_pct": 3.26,
+      "value_gbp": 322.5,
+      "return_pct": 3.2,
+      "entry_date": "2026-11-13",
+      "why": "~15x operating profit \u00b7 cash yield 7% \u00b7 ROE 32% \u00b7 sales +18% \u00b7 debt 2.8x profits",
+      "rank_at_buy": 13
+    },
+    {
       "ticker": "OMC",
       "name": "Omnicom Group",
       "sleeve": "pick",
-      "weight_pct": 3.22,
-      "value_gbp": 318.25,
-      "return_pct": 1.84,
+      "weight_pct": 3.24,
+      "value_gbp": 320.39,
+      "return_pct": 2.52,
       "entry_date": "2026-11-13",
       "why": "~9x operating profit \u00b7 cash yield 19% \u00b7 ROE 10% \u00b7 sales +59% \u00b7 debt 1.8x profits",
       "rank_at_buy": 29
@@ -149,8 +154,8 @@
       "name": "Airtel Africa",
       "sleeve": "pick",
       "weight_pct": 3.2,
-      "value_gbp": 316.09,
-      "return_pct": 1.15,
+      "value_gbp": 316.52,
+      "return_pct": 1.29,
       "entry_date": "2026-11-13",
       "why": "~8x operating profit \u00b7 cash yield 9% \u00b7 ROE 27% \u00b7 sales +25% \u00b7 debt 1.8x profits",
       "rank_at_buy": 21
@@ -159,9 +164,9 @@
       "ticker": "HAS",
       "name": "Hasbro",
       "sleeve": "pick",
-      "weight_pct": 3.09,
-      "value_gbp": 305.26,
-      "return_pct": -2.32,
+      "weight_pct": 2.97,
+      "value_gbp": 293.23,
+      "return_pct": -6.17,
       "entry_date": "2026-11-13",
       "why": "~14x operating profit \u00b7 cash yield 5% \u00b7 ROE 140% \u00b7 sales +15% \u00b7 debt 1.6x profits",
       "rank_at_buy": 15
@@ -170,9 +175,9 @@
       "ticker": "HOC.L",
       "name": "Hochschild Mining",
       "sleeve": "pick",
-      "weight_pct": 2.88,
-      "value_gbp": 284.4,
-      "return_pct": -8.99,
+      "weight_pct": 2.86,
+      "value_gbp": 282.32,
+      "return_pct": -9.66,
       "entry_date": "2026-11-13",
       "why": "~5x operating profit \u00b7 cash yield 11% \u00b7 ROE 42% \u00b7 sales +62% \u00b7 net cash",
       "rank_at_buy": 3
@@ -181,9 +186,9 @@
       "ticker": "PAF.L",
       "name": "Pan African Resources",
       "sleeve": "pick",
-      "weight_pct": 2.71,
-      "value_gbp": 268.07,
-      "return_pct": -14.22,
+      "weight_pct": 2.68,
+      "value_gbp": 264.79,
+      "return_pct": -15.27,
       "entry_date": "2026-11-13",
       "why": "~5x operating profit \u00b7 cash yield 11% \u00b7 ROE 45% \u00b7 sales +91% \u00b7 net cash",
       "rank_at_buy": 4
@@ -331,7 +336,7 @@
   ],
   "issues": [],
   "schedule": {
-    "next_checkin": "2026-12-20T17:00+00:00",
+    "next_checkin": "2026-12-23T17:00+00:00",
     "checkin_days": [
       "wed",
       "sun"
