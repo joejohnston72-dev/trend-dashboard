@@ -3,7 +3,7 @@
   "slug": "value",
   "kind": "portfolio",
   "status": "active",
-  "generated_at": "2026-12-26T15:32:51+00:00",
+  "generated_at": "2026-12-28T08:10:52+00:00",
   "strategy": {
     "name": "value",
     "core_weight": 0.75,
@@ -11,10 +11,10 @@
     "benchmark": "Vanguard FTSE All-World (Acc)"
   },
   "headline": {
-    "return_pct": 0.36,
+    "return_pct": 0.35,
     "bench_return_pct": 1.17,
-    "vs_bench_pts": -0.81,
-    "nav_gbp": 10035.95,
+    "vs_bench_pts": -0.82,
+    "nav_gbp": 10034.86,
     "cash_gbp": 0.0,
     "start_capital": 10000.0,
     "start_date": "2026-11-13",
@@ -85,6 +85,11 @@
       "date": "2026-12-26",
       "port_pct": 0.36,
       "bench_pct": 1.17
+    },
+    {
+      "date": "2026-12-28",
+      "port_pct": 0.35,
+      "bench_pct": 1.17
     }
   ],
   "holdings": [
@@ -115,8 +120,8 @@
       "name": "NetApp",
       "sleeve": "pick",
       "weight_pct": 3.66,
-      "value_gbp": 367.66,
-      "return_pct": 17.65,
+      "value_gbp": 367.36,
+      "return_pct": 17.55,
       "entry_date": "2026-11-13",
       "why": "~18x operating profit \u00b7 cash yield 3% \u00b7 ROE 115% \u00b7 sales +30% \u00b7 net cash",
       "rank_at_buy": 26
@@ -126,8 +131,8 @@
       "name": "Omnicom Group",
       "sleeve": "pick",
       "weight_pct": 3.37,
-      "value_gbp": 338.6,
-      "return_pct": 8.35,
+      "value_gbp": 338.32,
+      "return_pct": 8.26,
       "entry_date": "2026-11-13",
       "why": "~9x operating profit \u00b7 cash yield 19% \u00b7 ROE 10% \u00b7 sales +59% \u00b7 debt 1.8x profits",
       "rank_at_buy": 29
@@ -148,8 +153,8 @@
       "name": "Corpay",
       "sleeve": "pick",
       "weight_pct": 3.28,
-      "value_gbp": 329.46,
-      "return_pct": 5.43,
+      "value_gbp": 329.19,
+      "return_pct": 5.34,
       "entry_date": "2026-11-13",
       "why": "~15x operating profit \u00b7 cash yield 7% \u00b7 ROE 32% \u00b7 sales +18% \u00b7 debt 2.8x profits",
       "rank_at_buy": 13
@@ -170,8 +175,8 @@
       "name": "Hasbro",
       "sleeve": "pick",
       "weight_pct": 2.89,
-      "value_gbp": 290.21,
-      "return_pct": -7.13,
+      "value_gbp": 289.97,
+      "return_pct": -7.21,
       "entry_date": "2026-11-13",
       "why": "~14x operating profit \u00b7 cash yield 5% \u00b7 ROE 140% \u00b7 sales +15% \u00b7 debt 1.6x profits",
       "rank_at_buy": 15
@@ -341,7 +346,7 @@
   ],
   "issues": [],
   "schedule": {
-    "next_checkin": "2026-12-27T17:00+00:00",
+    "next_checkin": "2026-12-30T17:00+00:00",
     "checkin_days": [
       "wed",
       "sun"
